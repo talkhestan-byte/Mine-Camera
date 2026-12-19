@@ -1,0 +1,22 @@
+{
+  "cameras": [
+    {
+      "id": "cam-01",
+      "name": "نمونه دوربین ورودی",
+      "type": "ip",
+      "location": "ورودی معدن",
+      "host": "192.168.1.50",
+      "rtspUrl": "rtsp://USERNAME:PASSWORD@192.168.1.50:554/REPLACE_WITH_DEVICE_STREAM_PATH",
+      "webrtcUrl": null
+    },
+    {
+      "id": "dvr-01-ch01",
+      "name": "نمونه کانال ۱ دستگاه DVR",
+      "type": "dvr",
+      "location": "محوطه",
+      "host": "192.168.1.60",
+      "rtspUrl": "rtsp://USERNAME:PASSWORD@192.168.1.60:554/REPLACE_WITH_DVR_CHANNEL_PATH",
+      "webrtcUrl": null
+    }
+  ]
+}
