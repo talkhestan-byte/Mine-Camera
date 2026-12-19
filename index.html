@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="سامانه مستقل مشاهده و مدیریت دوربین‌های معدن">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/camera.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/camera.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <title>دوربین معدن</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">●</span><div><h1>دوربین معدن</h1><p>سامانه پایش تصویری</p></div></div>
+    <div class="status" id="connectionStatus" role="status"><i></i> در انتظار اتصال به سرور</div>
+  </header>
+  <main>
+    <section class="intro">
+      <div><h2>نمای زنده دوربین‌ها</h2><p>حداکثر ۶ تصویر را هم‌زمان انتخاب و مشاهده کنید.</p></div>
+      <button id="refreshBtn" class="secondary" type="button">بروزرسانی فهرست</button>
+    </section>
+    <section class="viewer-section">
+      <div class="section-heading"><h3>نمایشگرها</h3><span id="selectedCount">۰ از ۶ انتخاب شده</span></div>
+      <div id="viewerGrid" class="viewer-grid">
+        <div class="empty-state"><span>▣</span><strong>هنوز دوربینی انتخاب نشده است</strong><small>از فهرست پایین، دوربین‌ها را انتخاب کنید.</small></div>
+      </div>
+    </section>
+    <section class="camera-section">
+      <div class="section-heading"><h3>فهرست دوربین‌ها</h3><span id="cameraCount">۰ دوربین</span></div>
+      <div id="cameraList" class="camera-list"><div class="loading">در حال دریافت فهرست دوربین‌ها…</div></div>
+    </section>
+    <p class="notice" id="notice">برای شروع، سرویس مرکزی دوربین باید روی سرور معدن راه‌اندازی و به این برنامه متصل شود.</p>
+  </main>
+  <footer>Mine-Camera · نسخه آغازین PWA</footer>
+  <script src="./app.js" defer></script>
+</body>
+</html>
