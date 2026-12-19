@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "دوربین معدن",
+  "short_name": "دوربین معدن",
+  "description": "سامانه مشاهده و مدیریت دوربین‌های معدن",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1120",
+  "theme_color": "#111827",
+  "icons": [
+    { "src": "./icons/camera.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
