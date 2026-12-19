@@ -1,0 +1,8 @@
+{
+  "name": "mine-camera-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local API for the Mine-Camera PWA",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=20" }
+}
