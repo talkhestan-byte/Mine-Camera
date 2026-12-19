@@ -76,6 +76,10 @@ const server = http.createServer(async (req, res) => {
     }
     if (req.method !== "GET") return send(res, 405, { error: "method_not_allowed" });
     const relative = url.pathname === "/" ? "index.html" : decodeURIComponent(url.pathname).replace(/^\/+/, "");
+    const segments = relative.split(/[\\/]+/);
+    if (segments.some(part => !part || part.startsWith(".") || part.toLowerCase() === "server")) {
+      return send(res, 404, { error: "not_found" });
+    }
     const file = path.resolve(ROOT, relative);
     if (!file.startsWith(ROOT + path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) {
       return send(res, 404, { error: "not_found" });
